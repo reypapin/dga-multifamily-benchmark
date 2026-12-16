@@ -77,7 +77,7 @@ Under a 1:100 DGA-to-legitimate traffic ratio on unseen word list families, the 
 ```bibtex
 @inproceedings{leyva2026dga,
   author    = {Leyva La O, Reynier and Catania, Carlos A.},
-  title     = {A Training and Evaluation Methodology for Robust {DGA} Detection},
+  title     = {Benchmarking Word List DGA Detection under Class Imbalance},
   booktitle = {ARGENCON 2026},
   year      = {2026},
   publisher = {IEEE}
